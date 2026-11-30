@@ -192,6 +192,12 @@
     "branch": "main",
     "notify": true
   },
+   {
+    "fork": "Marukon/VibeOffice",
+    "upstream": "tcchen2026/VibeOffice",
+    "branch": "dev",
+    "notify": true
+  },
   {
     "fork": "Marukon/Geogebra-WebChat",
     "upstream": "liangdabiao/Geogebra-WebChat",
