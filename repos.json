@@ -1,10 +1,4 @@
 [
- {
-    "fork": "Marukon/InstallerX-Revived",
-    "upstream": "wxxsfxyzm/InstallerX-Revived",
-    "branch": "main",
-    "notify": true
-  },
   {
     "fork": "Marukon/next-ai-draw-io",
     "upstream": "DayuanJiang/next-ai-draw-io",
