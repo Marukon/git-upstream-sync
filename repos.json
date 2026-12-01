@@ -36,12 +36,6 @@
     "notify": true
   },
   {
-    "fork": "Marukon/jsoneditor",
-    "upstream": "josdejong/jsoneditor",
-    "branch": "develop",
-    "notify": true
-  },
-  {
     "fork": "Marukon/Action-Build",
     "upstream": "Numbersf/Action-Build",
     "branch": "BakaSU",
@@ -79,18 +73,6 @@
     "notify": true
   },
   {
-    "fork": "Marukon/QR-Code-Generator",
-    "upstream": "StudyJam/QR-Code-Generator",
-    "branch": "main",
-    "notify": true
-  },
-  {
-    "fork": "Marukon/gift-book",
-    "upstream": "jingguanzhang/gift-book",
-    "branch": "main",
-    "notify": true
-  },
-  {
     "fork": "Marukon/PaperStudio",
     "upstream": "jingguanzhang/PaperStudio",
     "branch": "main",
@@ -121,12 +103,6 @@
     "notify": true
   },
   {
-    "fork": "Marukon/2fa",
-    "upstream": "wuzf/2fa",
-    "branch": "main",
-    "notify": true
-  },
-  {
     "fork": "Marukon/couple-flying-chess",
     "upstream": "woniu9524/couple-flying-chess",
     "branch": "master",
@@ -148,12 +124,6 @@
     "fork": "Marukon/rustdesk",
     "upstream": "rustdesk/rustdesk",
     "branch": "master",
-    "notify": true
-  },
-  {
-    "fork": "Marukon/SBTI",
-    "upstream": "pingfanfan/SBTI",
-    "branch": "main",
     "notify": true
   },
   {
