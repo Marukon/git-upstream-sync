@@ -175,6 +175,12 @@
     "notify": true
   },
   {
+    "fork": "Marukon/ofdrw-viewer",
+    "upstream": "ofdrw/ofdrw-viewer",
+    "branch": "main",
+    "notify": true
+  },
+  {
     "fork": "Marukon/ElegantClipboard",
     "upstream": "Y-ASLant/ElegantClipboard",
     "branch": "gpui",
