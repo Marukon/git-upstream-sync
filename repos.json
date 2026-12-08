@@ -79,6 +79,12 @@
     "notify": true
   },
   {
+    "fork": "Marukon/YIERBUBU",
+    "upstream": "RedIce007/YIERBUBU",
+    "branch": "master",
+    "notify": true
+  },
+  {
     "fork": "Marukon/it-tools",
     "upstream": "CorentinTh/it-tools",
     "branch": "main",
