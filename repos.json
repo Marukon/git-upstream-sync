@@ -81,7 +81,7 @@
   {
     "fork": "Marukon/YIERBUBU",
     "upstream": "RedIce007/YIERBUBU",
-    "branch": "master",
+    "branch": "main",
     "notify": true
   },
   {
