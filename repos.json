@@ -6,6 +6,12 @@
     "notify": true
   },
   {
+    "fork": "Marukon/ColorOSGmsNetworkGuard",
+    "upstream": "cvhhji/ColorOSGmsNetworkGuard",
+    "branch": "main",
+    "notify": true
+  },
+  {
     "fork": "Marukon/excalidraw",
     "upstream": "excalidraw/excalidraw",
     "branch": "master",
