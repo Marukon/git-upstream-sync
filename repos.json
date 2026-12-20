@@ -17,6 +17,7 @@
     "branch": "master",
     "notify": true
   },
+  
   {
     "fork": "Marukon/drawio",
     "upstream": "jgraph/drawio",
@@ -26,6 +27,12 @@
   {
     "fork": "Marukon/jsoncrack.com",
     "upstream": "AykutSarac/jsoncrack.com",
+    "branch": "main",
+    "notify": true
+  },
+  {
+    "fork": "Marukon/Sesame-F",
+    "upstream": "Daqinshihuang/Sesame-F",
     "branch": "main",
     "notify": true
   },
