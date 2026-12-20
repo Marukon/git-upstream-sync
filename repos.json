@@ -25,6 +25,12 @@
     "notify": true
   },
   {
+    "fork": "Marukon/TroveKit",
+    "upstream": "1595901624/TroveKit",
+    "branch": "main",
+    "notify": true
+  },
+  {
     "fork": "Marukon/jsoncrack.com",
     "upstream": "AykutSarac/jsoncrack.com",
     "branch": "main",
