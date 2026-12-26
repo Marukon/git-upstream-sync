@@ -139,12 +139,6 @@
     "notify": true
   },
   {
-    "fork": "Marukon/tieba_lite",
-    "upstream": "odlove/tieba_lite",
-    "branch": "master",
-    "notify": true
-  },
-  {
     "fork": "Marukon/Sesame-M",
     "upstream": "aw1y2z/Sesame-M",
     "branch": "main",
