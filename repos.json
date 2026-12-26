@@ -181,6 +181,12 @@
     "notify": true
   },
   {
+    "fork": "Marukon/fuckAIGC",
+    "upstream": "mengxizhuo/fuckAIGC",
+    "branch": "main",
+    "notify": true
+  },
+  {
     "fork": "Marukon/ofdrw-viewer",
     "upstream": "ofdrw/ofdrw-viewer",
     "branch": "main",
