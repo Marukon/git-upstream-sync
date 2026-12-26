@@ -186,4 +186,11 @@
     "branch": "main",
     "notify": true
   }
+,
+  {
+    "fork": "Marukon/cloud-music",
+    "upstream": "kian-ruan/cloud-music",
+    "branch": "main",
+    "notify": true
+  }
 ]
