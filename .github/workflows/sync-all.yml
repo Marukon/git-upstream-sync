@@ -2,7 +2,7 @@ name: Sync All Forks
 
 on:
   schedule:
-    - cron: "0 13/24 * * *" 
+    - cron: "0 13/24 * * *"
   workflow_dispatch:
     inputs:
       force_sync:
@@ -10,17 +10,27 @@ on:
         required: false
         default: false
         type: boolean
+      max_jobs:
+        description: 'Max parallel sync workers (default: 4)'
+        required: false
+        default: '4'
+        type: string
+
+concurrency:
+  group: sync-all-forks
+  cancel-in-progress: false
 
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
 
     steps:
       - name: Checkout sync-center
         uses: actions/checkout@v4
 
-      - name: Install jq
-        run: sudo apt-get update && sudo apt-get install -y jq
+      - name: Ensure jq is installed
+        run: command -v jq >/dev/null 2>&1 || (sudo apt-get update && sudo apt-get install -y jq)
 
       # 恢复缓存状态
       - name: Restore Sync State
@@ -38,13 +48,14 @@ jobs:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
           FORCE_SYNC: ${{ inputs.force_sync || false }}
+          MAX_JOBS: ${{ inputs.max_jobs || '4' }}
         run: |
           chmod +x scripts/sync.sh
           ./scripts/sync.sh repos.json
 
-      # 保存新的缓存状态
+      # 保存新的缓存状态（即使部分仓库失败也保留已成功同步仓库的缓存）
       - name: Save Sync State
-        if: success()
+        if: ${{ !cancelled() }}
         uses: actions/cache/save@v4
         with:
           path: sync_state.json
