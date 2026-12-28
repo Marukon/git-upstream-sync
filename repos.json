@@ -61,12 +61,6 @@
     "notify": true
   },
   {
-    "fork": "Marukon/win11React",
-    "upstream": "blueedgetechno/win11React",
-    "branch": "master",
-    "notify": true
-  },
-  {
     "fork": "Marukon/PaperStudio",
     "upstream": "jingguanzhang/PaperStudio",
     "branch": "main",
